@@ -60,7 +60,6 @@ spec:
     - secretKey: docker_io_url
       remoteRef:
         key: docker-url
-
 ---
 # Source: secrets/templates/external-secret.yaml
 apiVersion: external-secrets.io/v1beta1
