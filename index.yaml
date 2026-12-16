@@ -3,6 +3,19 @@ entries:
   secrets:
   - apiVersion: v2
     appVersion: "1.0"
+    created: "2026-12-16T10:13:26.900044719Z"
+    dependencies:
+    - name: common
+      repository: https://camptocamp.github.io/helm-common
+      version: 1.0.1
+    description: A chart to manage the application secrets
+    digest: b126350bde9d24135ccab15da124bcb0a53a022565052515d3b3f34bc5793cf5
+    name: secrets
+    urls:
+    - https://github.com/camptocamp/helm-secrets/releases/download/1.2.4/secrets-1.2.4.tgz
+    version: 1.2.4
+  - apiVersion: v2
+    appVersion: "1.0"
     created: "2024-09-13T14:41:34.22287749Z"
     dependencies:
     - name: common
@@ -209,4 +222,4 @@ entries:
     urls:
     - https://github.com/camptocamp/helm-secrets/releases/download/0.1.1/secrets-0.1.1.tgz
     version: 0.1.1
-generated: "2024-09-13T14:41:34.222976947Z"
+generated: "2026-12-16T10:13:26.900152138Z"
